@@ -6,59 +6,63 @@ calculate = function(){
  const read = id => Math.max(0,
  Math.floor(Number(document.getElementById(id)?.value)||0));
 
- const skins = [...document.querySelectorAll('.skin-level')]
- .filter(s=>Number(s.value)>0);
+ const selected = selector =>
+ [...document.querySelectorAll(selector)]
+ .filter(el=>Number(el.value)>0);
 
- const weapons = [...document.querySelectorAll('.weapon-level')]
- .filter(s=>Number(s.value)>0);
+ const xsuits = selected('.skin-level');
+ const weapons = selected('.weapon-level');
+ const ultimate = selected('.ultimate-owned');
 
- const cars = [...document.querySelectorAll('.car-count[id]')];
+ const cars = [...document.querySelectorAll('.car-count')]
+ .filter(el=>el.id.startsWith('car-'));
 
- const ultimate = [...document.querySelectorAll('.ultimate-owned')]
- .filter(s=>s.value==='1');
-
- const carCount = cars.reduce((a,s)=>a+read(s.id),0);
+ const carCount = cars.reduce(
+ (sum,el)=>sum+read(el.id),0);
 
  const rareCount = read('rare-rp')+
- read('rare-outfits')+read('rare-weapons')+
+ read('rare-outfits')+
+ read('rare-weapons')+
  read('rare-titles');
 
- const rareValue = read('rare-rp')*20+
- read('rare-outfits')*30+
- read('rare-weapons')*15+
- read('rare-titles')*10;
-
  const rows = [
- ['X-Suits',skins.length,
- skins.reduce((a,s)=>a+(xp[Number(s.value)]||0),0)],
+ ['X-Suits',xsuits.length,
+ xsuits.reduce((sum,el)=>
+ sum+(xp[Number(el.value)]||0),0)],
 
  ['Upgradeable Weapons',weapons.length,
- weapons.reduce((a,s)=>a+(wp[Number(s.value)]||0),0)],
+ weapons.reduce((sum,el)=>
+ sum+(wp[Number(el.value)]||0),0)],
 
  ['Luxury Vehicles',carCount,carCount*100],
 
- ['Ultimate Outfits',ultimate.length,ultimate.length*60],
+ ['Ultimate Outfits',ultimate.length,
+ ultimate.length*60],
 
- ['Mythic Outfits',read('mythic'),read('mythic')*5],
+ ['Mythic Outfits',read('mythic'),
+ read('mythic')*5],
 
- ['Rare Collectibles',rareCount,rareValue]
+ ['Rare Collectibles',rareCount,
+ read('rare-rp')*20+
+ read('rare-outfits')*30+
+ read('rare-weapons')*15+
+ read('rare-titles')*10]
  ];
 
- const total = rows.reduce((a,r)=>a+r[2],0);
-
- const low = Math.round(total*0.8);
- const high = Math.round(total*1.2);
+ const total = rows.reduce((sum,r)=>sum+r[2],0);
 
  const result = document.getElementById('result');
 
- result.textContent = '$'+low+' - $'+high;
+ result.textContent =
+ '$'+Math.round(total*0.8)+
+ ' - $'+Math.round(total*1.2);
 
  let report = document.getElementById('breakdown');
 
  if(!report){
- report=document.createElement('div');
- report.id='breakdown';
- result.after(report);
+  report = document.createElement('div');
+  report.id = 'breakdown';
+  result.after(report);
  }
 
  report.style.cssText =
@@ -72,9 +76,8 @@ calculate = function(){
 
  <p>Collection Level: ${read('collectionlevel')}</p>
 
- <table style="width:100%;border-collapse:collapse;font-size:13px">
-
- <tr style="color:#ffbf00">
+ <table style="width:100%;font-size:13px;border-collapse:collapse">
+ <tr>
  <th align="left">Category</th>
  <th>Owned</th>
  <th align="right">Value</th>
@@ -85,18 +88,21 @@ calculate = function(){
  <td style="padding:12px 0">${r[0]}</td>
  <td align="center">${r[1]}</td>
  <td align="right">$${r[2]}</td>
- </tr>
- `).join('')}
+ </tr>`).join('')}
 
  </table>
 
- <h3>Total Items: ${rows.reduce((a,r)=>a+r[1],0)}</h3>
+ <h3>Selected weapons</h3>
+
+ ${weapons.map(el=>`
+ <p>${el.parentElement.querySelector('h3')?.textContent||'Weapon'}
+ - Level ${Number(el.value)}
+ - $${wp[Number(el.value)]||0}</p>
+ `).join('')}
 
  <h2 style="color:#ffbf00">Total: $${total}</h2>
 
- <p style="font-size:12px;color:#999">
- Demo estimate - not verified market value.
- </p>
+ <p>Demo estimate - not verified market value.</p>
  `;
 
  document.getElementById('report-player').textContent =
@@ -105,5 +111,7 @@ calculate = function(){
  document.getElementById('report-id').textContent =
  'Player ID: '+(document.getElementById('playerid')?.value||'-');
 
- report.scrollIntoView({behavior:'smooth',block:'start'});
+ report.scrollIntoView({
+ behavior:'smooth',block:'start'
+ });
 };
