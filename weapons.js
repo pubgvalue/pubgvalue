@@ -1,5 +1,5 @@
 async function loadWeapons(){
- const response = await fetch("weapons.json?v=4");
+ const response = await fetch("weapons.json?v=17");
  const weapons = await response.json();
 
  const section = document.createElement('div');
@@ -25,7 +25,7 @@ async function loadWeapons(){
    <select id="${id}" class="weapon-level"
    style="width:100%">
    <option value="0">Not owned</option>
-   ${Array.from({length:7},(_,i)=>
+   ${Array.from({length:["Sealed Nether","Tidal Embrace","Roaring Immolation"].includes(name) ? 8 : 7},(_,i)=>
    `<option value="${i+1}">Level ${i+1}</option>`
    ).join('')}
    </select>`;

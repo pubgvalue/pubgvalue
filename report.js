@@ -1,7 +1,7 @@
 calculate = function(){
 
  const xp = [0,40,65,90,130,180,250,350];
- const wp = [0,15,25,40,60,85,120,180];
+ const wp = [0,15,25,40,60,85,120,180,250];
 
  const read = id => Math.max(0,
  Math.floor(Number(document.getElementById(id)?.value)||0));
