@@ -3,24 +3,136 @@
     "id": "pharaoh",
     "name": "Golden Pharaoh X-Suit",
     "category": "xsuit",
-    "image": "images/pharaoh.jpg"
+    "image": "images/pharaoh.jpg",
+    "max": 7,
+    "price": 40
   },
   {
     "id": "bloodraven",
     "name": "Blood Raven X-Suit",
     "category": "xsuit",
-    "image": "images/bloodraven.jpg"
+    "image": "images/bloodraven.jpg",
+    "max": 6,
+    "price": 40
   },
   {
     "id": "poseidon",
     "name": "Poseidon X-Suit",
     "category": "xsuit",
-    "image": "images/poseidon.jpg"
+    "image": "images/poseidon.jpg",
+    "max": null,
+    "price": 40
   },
   {
     "id": "silvanus",
     "name": "Silvanus X-Suit",
     "category": "xsuit",
-    "image": "images/silvanus.jpg"
+    "image": "images/silvanus.jpg",
+    "max": null,
+    "price": 40
+  },
+  {
+    "id": "avalanche",
+    "name": "Avalanche X-Suit",
+    "category": "xsuit",
+    "image": "images/avalanche.jpg",
+    "max": null,
+    "price": 40
+  },
+  {
+    "id": "iridescence",
+    "name": "Iridescence X-Suit",
+    "category": "xsuit",
+    "image": "images/iridescence.jpg",
+    "max": 7,
+    "price": 40
+  },
+  {
+    "id": "arcanejester",
+    "name": "Arcane Jester X-Suit",
+    "category": "xsuit",
+    "image": "images/arcanejester.jpg",
+    "max": null,
+    "price": 40
+  },
+  {
+    "id": "stygianliege",
+    "name": "Stygian Liege X-Suit",
+    "category": "xsuit",
+    "image": "images/stygianliege.jpg",
+    "max": null,
+    "price": 40
+  },
+  {
+    "id": "marmoris",
+    "name": "Marmoris X-Suit",
+    "category": "xsuit",
+    "image": "images/marmoris.jpg",
+    "max": 7,
+    "price": 40
+  },
+  {
+    "id": "fiore",
+    "name": "Fiore X-Suit",
+    "category": "xsuit",
+    "image": "images/fiore.jpg",
+    "max": null,
+    "price": 40
+  },
+  {
+    "id": "ignis",
+    "name": "Ignis X-Suit",
+    "category": "xsuit",
+    "image": "images/ignis.jpg",
+    "max": 7,
+    "price": 40
+  },
+  {
+    "id": "galadria",
+    "name": "Galadria X-Suit",
+    "category": "xsuit",
+    "image": "images/galadria.jpg",
+    "max": null,
+    "price": 40
+  },
+  {
+    "id": "anukhra",
+    "name": "Anukhra X-Suit",
+    "category": "xsuit",
+    "image": "images/anukhra.jpg",
+    "max": null,
+    "price": 40
+  },
+  {
+    "id": "dravion",
+    "name": "Dravion X-Suit",
+    "category": "xsuit",
+    "image": "images/dravion.jpg",
+    "max": null,
+    "price": 40
+  },
+  {
+    "id": "phoenixtra",
+    "name": "Phoenixtra X-Suit",
+    "category": "xsuit",
+    "image": "images/phoenixtra.jpg",
+    "max": null,
+    "price": 40
+  },
+  {
+    "id": "druvaen",
+    "name": "Druvaen X-Suit",
+    "category": "xsuit",
+    "image": "images/druvaen.jpg",
+    "max": null,
+    "price": 40
+  },
+  {
+    "id": "miravix",
+    "name": "Miravix X-Suit",
+    "category": "xsuit",
+    "image": "images/miravix.jpg",
+    "max": null,
+    "price": 40
   }
 ]

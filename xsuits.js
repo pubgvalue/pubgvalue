@@ -18,14 +18,7 @@ async function loadSkins() {
    <select class="skin-level"
    style="width:100%;padding:12px;border-radius:8px">
    <option value="0">Not owned</option>
-   <option value="1">Level 1</option>
-   <option value="2">Level 2</option>
-   <option value="3">Level 3</option>
-   <option value="4">Level 4</option>
-   <option value="5">Level 5</option>
-   <option value="6">Level 6</option>
-   <option value="7">Level 7</option>
-   </select>`;
+   ${Array.from({length:skin.max || 7},(_,i)=>`<option value="${i+1}">Level ${i+1}</option>`).join("")}</select>`;
 
   section.appendChild(card);
  });
