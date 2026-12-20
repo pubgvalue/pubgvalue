@@ -1,0 +1,13 @@
+{
+ "Honor": ["Moonflutter Surge"],
+ "Bugatti": ["Chiron", "La Voiture Noire"],
+ "Lamborghini": ["Aventador SVJ", "Urus", "Estoque"],
+ "McLaren": ["570S"],
+ "Aston Martin": ["DBS", "DBX", "Valkyrie"],
+ "Koenigsegg": ["Jesko", "Gemera"],
+ "Bentley": ["Batur", "Continental GT", "Bentayga", "Flying Spur"],
+ "Pagani": ["Huayra", "Imola"],
+ "Lotus": ["Eletre", "Emira"],
+ "Maserati": ["MC20", "Levante"],
+ "Tesla": ["Model Y", "Roadster"]
+}
