@@ -1,5 +1,5 @@
 async function loadWeapons(){
- const response = await fetch('weapons.json');
+ const response = await fetch("weapons.json?v=4");
  const weapons = await response.json();
 
  const section = document.createElement('div');
