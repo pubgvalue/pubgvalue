@@ -280,7 +280,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/304134082a%21lv46--m416-glacier-lv1--honey-badger-sweet-frost-l/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "Global",
       "asking_price": 14.99,
       "sold_price": null,
@@ -299,7 +299,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/300726790a%21m416-glacier-lv1--mf-15--account-lv76--mythic-helm/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "NA",
       "asking_price": 16,
       "sold_price": null,
@@ -318,7 +318,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/304607549a%21m416-glacier-lv2--m762-lv1--1-mythic-set--level-63/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "Asia",
       "asking_price": 16,
       "sold_price": null,
@@ -337,7 +337,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/300497910a%21m416-glacier-lv2--akm-lv1--s18-kill-message--accou/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "EU",
       "asking_price": 18,
       "sold_price": null,
@@ -356,7 +356,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/298927214a%21lv-71--m416-glacier-lv-6--m416-crimson-lv-4--akm-p/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "Global",
       "asking_price": 120,
       "sold_price": null,
@@ -371,30 +371,11 @@
       "notes": "Crimson Lv.4, 3 X-Suits"
     },
     {
-      "listing_id": "296086454",
-      "source": "PlayerAuctions",
-      "url": "https://www.playerauctions.com/pubg-mobile-account/296086454a%21m416-glacier-lv-7-l--82-high-level--season-4-face-/",
-      "research_date": "2026-12-20",
-      "source_verified": true,
-      "region": "EU",
-      "asking_price": 165,
-      "sold_price": null,
-      "status": "asking_price_only",
-      "weapons": [
-        {
-          "type": "M416",
-          "skin": "Glacier",
-          "level": 7
-        }
-      ],
-      "notes": "2 X-Suits, Collection Lv.64"
-    },
-    {
       "listing_id": "297992218",
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/297992218a%21lv-74--m416-glacier-lv-7--ump45-cryofrost-lv-4--ak/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "Global",
       "asking_price": 170,
       "sold_price": null,
@@ -407,6 +388,161 @@
         }
       ],
       "notes": "44 weapon lab, 3 X-Suits"
+    },
+    {
+      "listing_id": "294220832",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/294220832a%2122-pubg-mobile-global-account--glacier-m416-lv5--x/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 87,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "upgradeable_count": 17,
+      "xsuit_count": null,
+      "collection_level": null,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 5
+        }
+      ]
+    },
+    {
+      "listing_id": "299032478",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/299032478a%21duo-glaciers--1x-ultimate-set--1x-ultimate-mask--3/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 130,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "upgradeable_count": null,
+      "xsuit_count": 3,
+      "collection_level": null,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 6
+        },
+        {
+          "type": "M416",
+          "skin": "Shinobi Kami",
+          "level": 3
+        }
+      ]
+    },
+    {
+      "listing_id": "295689037",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/295689037a%21rare-pubg-account---glacier-m416-final-form--x-sui/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 200,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "upgradeable_count": 23,
+      "xsuit_count": null,
+      "collection_level": null,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 6
+        }
+      ]
+    },
+    {
+      "listing_id": "299658728",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/299658728a%21glacier-max--9x-xsuits--super-cars/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 350,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "upgradeable_count": null,
+      "xsuit_count": 9,
+      "collection_level": 66,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        }
+      ]
+    },
+    {
+      "listing_id": "301753580",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/301753580a%210aple16-lv89--2x-conqu--4-xsuit--ult-blue-mummy--m/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 369,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "upgradeable_count": 54,
+      "xsuit_count": 4,
+      "collection_level": null,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        },
+        {
+          "type": "M416",
+          "skin": "The Fool",
+          "level": 7
+        },
+        {
+          "type": "M416",
+          "skin": "Crimson",
+          "level": 7
+        }
+      ]
+    },
+    {
+      "listing_id": "298730877",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/298730877a%216-super-cars--4-xsuits--ultimate-set--akm-glacier-/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 450,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "upgradeable_count": 29,
+      "xsuit_count": 4,
+      "collection_level": null,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Silver Guru",
+          "level": 4
+        }
+      ]
+    },
+    {
+      "listing_id": "296086454",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/296086454a%21m416-glacier-lv-7-l--82-high-level--season-4-face-/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 165,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "upgradeable_count": null,
+      "xsuit_count": 2,
+      "collection_level": 64,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        }
+      ]
     }
   ]
 }
