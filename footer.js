@@ -31,6 +31,10 @@ ${hu?'Visszajelzés':'Feedback'}
 </a>
 </p>
 
+<p><a style="color:#ffbf00"
+href="privacy.html#${hu?'hu':'en'}">
+${hu?'Adatvédelmi tájékoztató':'Privacy Policy'}
+</a></p>
 <p>pubgvalue.contact@gmail.com</p>
 
 <p>${hu
