@@ -30,7 +30,6 @@ cars.forEach((car,i)=>{
  const card = document.createElement('div');
  card.style.cssText = 'background:#242832;padding:15px;margin:12px 0;border-radius:12px';
  card.innerHTML = `
- <img src="images/car${i}.jpg"
  onerror="this.style.display='none'"
  style="width:100%;height:160px;object-fit:contain">
  <h3>${car}</h3>

@@ -78,3 +78,23 @@ body[data-language="hu"] p.translated-label::after {
  font-size:16px!important;
  line-height:22px!important;
 }
+
+/* Prevent legacy fields from shifting layout */
+#xsuit,
+#maxxsuit,
+#ultimate,
+#weapon,
+#maxweapon,
+#car {
+ display:none!important;
+}
+
+label:has(+ #xsuit),
+label:has(+ #maxxsuit),
+label:has(+ #ultimate),
+label:has(+ #weapon),
+label:has(+ #maxweapon),
+label:has(+ #car) {
+ display:none!important;
+}
+
