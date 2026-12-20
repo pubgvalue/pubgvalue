@@ -23,25 +23,6 @@
       "source_verified": false
     },
     {
-      "listing_id": "304607549",
-      "source": "PlayerAuctions",
-      "url": "https://www.playerauctions.com/pubg-mobile-account/304607549a/",
-      "research_date": "2026-12-20",
-      "region": "unknown",
-      "asking_price": 16,
-      "sold_price": null,
-      "status": "asking_price_only",
-      "weapons": [
-        {
-          "type": "M416",
-          "skin": "Glacier",
-          "level": 2
-        }
-      ],
-      "notes": "M762 Lv.1, 1 Mythic set",
-      "source_verified": false
-    },
-    {
       "listing_id": "298938575",
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/298938575a/",
@@ -122,7 +103,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/298406849a/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "Asia",
       "account_level": 78,
       "asking_price": 100,
@@ -147,7 +128,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/293921525a/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "Asia",
       "account_level": 79,
       "asking_price": 250,
@@ -172,7 +153,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/298408470a/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "Global",
       "account_level": 84,
       "asking_price": 500,
@@ -202,7 +183,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/299050194a/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "EU",
       "account_level": 86,
       "asking_price": 650,
@@ -227,7 +208,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/298428556a/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "Global",
       "account_level": 74,
       "asking_price": 1200,
@@ -251,6 +232,106 @@
         }
       ],
       "notes": "112 upgradeable weapons, 16 sports cars"
+    },
+    {
+      "listing_id": "304770956",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/304770956a/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "EU",
+      "asking_price": 15,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "upgradeable_count": 4,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 1
+        }
+      ],
+      "notes": "3 Mythic sets"
+    },
+    {
+      "listing_id": "304607549",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/304607549a/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "ASIA",
+      "asking_price": 16,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "upgradeable_count": null,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 2
+        }
+      ],
+      "notes": "M762 Lv.1"
+    },
+    {
+      "listing_id": "304145145",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/304145145a/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "Global",
+      "asking_price": 19.99,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "upgradeable_count": 4,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 2
+        }
+      ],
+      "notes": "Collection level 25"
+    },
+    {
+      "listing_id": "304918550",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/304918550a/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "EU",
+      "asking_price": 110,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "upgradeable_count": null,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 6
+        }
+      ],
+      "notes": "X-Suit Lv.1, Ultimate"
+    },
+    {
+      "listing_id": "303939690",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/303939690a/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "EU",
+      "asking_price": 85,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "upgradeable_count": 24,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        }
+      ],
+      "notes": "M762 Lv.3, AKM Lv.2"
     }
   ]
 }
