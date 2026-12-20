@@ -19,7 +19,8 @@
           "level": 1
         }
       ],
-      "notes": "Honey Badger Lv.1"
+      "notes": "Honey Badger Lv.1",
+      "source_verified": false
     },
     {
       "listing_id": "304607549",
@@ -37,7 +38,8 @@
           "level": 2
         }
       ],
-      "notes": "M762 Lv.1, 1 Mythic set"
+      "notes": "M762 Lv.1, 1 Mythic set",
+      "source_verified": false
     },
     {
       "listing_id": "298938575",
@@ -55,7 +57,8 @@
           "level": 2
         }
       ],
-      "notes": "Other items unknown"
+      "notes": "Other items unknown",
+      "source_verified": false
     },
     {
       "listing_id": "295542447",
@@ -73,7 +76,8 @@
           "level": 1
         }
       ],
-      "notes": "6 year old account"
+      "notes": "6 year old account",
+      "source_verified": false
     },
     {
       "listing_id": "298927214",
@@ -91,7 +95,8 @@
           "level": 6
         }
       ],
-      "notes": "Crimson Lv.4, X-Suits"
+      "notes": "Crimson Lv.4, X-Suits",
+      "source_verified": false
     },
     {
       "listing_id": "294220828",
@@ -109,7 +114,143 @@
           "level": 6
         }
       ],
-      "notes": "8 upgradeable weapons"
+      "notes": "8 upgradeable weapons",
+      "source_verified": false
+    },
+    {
+      "listing_id": "298406849",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/298406849a/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "Asia",
+      "account_level": 78,
+      "asking_price": 100,
+      "sold_price": null,
+      "status": "expired_listing",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        },
+        {
+          "type": "M416",
+          "skin": "The Fool",
+          "level": 2
+        }
+      ],
+      "notes": "26 upgradeable weapons"
+    },
+    {
+      "listing_id": "293921525",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/293921525a/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "Asia",
+      "account_level": 79,
+      "asking_price": 250,
+      "sold_price": null,
+      "status": "expired_listing",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        },
+        {
+          "type": "M416",
+          "skin": "Sealed Nether",
+          "level": 7
+        }
+      ],
+      "notes": "X-Suit, 522+ cosmetics"
+    },
+    {
+      "listing_id": "298408470",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/298408470a/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "Global",
+      "account_level": 84,
+      "asking_price": 500,
+      "sold_price": null,
+      "status": "expired_listing",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        },
+        {
+          "type": "M416",
+          "skin": "Roaring Immolation",
+          "level": 7
+        },
+        {
+          "type": "M416",
+          "skin": "The Fool",
+          "level": 7
+        }
+      ],
+      "notes": "65 upgradeable weapons, 9 X-Suits"
+    },
+    {
+      "listing_id": "299050194",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/299050194a/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "EU",
+      "account_level": 86,
+      "asking_price": 650,
+      "sold_price": null,
+      "status": "expired_listing",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "The Fool",
+          "level": null
+        },
+        {
+          "type": "M416",
+          "skin": "Sealed Nether",
+          "level": null
+        }
+      ],
+      "notes": "Lamborghini, Fiery Mummy"
+    },
+    {
+      "listing_id": "298428556",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/298428556a/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "Global",
+      "account_level": 74,
+      "asking_price": 1200,
+      "sold_price": null,
+      "status": "expired_listing",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        },
+        {
+          "type": "M416",
+          "skin": "The Fool",
+          "level": 7
+        },
+        {
+          "type": "M416",
+          "skin": "Sealed Nether",
+          "level": 7
+        }
+      ],
+      "notes": "112 upgradeable weapons, 16 sports cars"
     }
   ]
 }
