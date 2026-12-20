@@ -1,37 +1,50 @@
-window.addEventListener('load', async () => {
- const key = 'pubgvalue_collection';
+(function(){
+ const key = 'pubgvalue_collection_v2';
 
- function fields() {
-  return [...document.querySelectorAll(
-   'input[id], .skin-level, .weapon-level, .car-count'
-  )];
+ function fields(){
+  return document.querySelectorAll('input, select');
  }
 
- function restore() {
-  try {
-   const saved = JSON.parse(localStorage.getItem(key) || '{}');
-   fields().forEach((el, i) => {
-    const id = el.id || el.className + i;
-    if(saved[id] !== undefined) el.value = saved[id];
+ function fieldKey(el,i){
+  return el.id || el.className+'-'+i;
+ }
+
+ function save(){
+  try{
+   const data = {};
+   fields().forEach((el,i)=>{
+    data[fieldKey(el,i)] = el.value;
    });
-  } catch(e) {}
+   localStorage.setItem(key,JSON.stringify(data));
+  }catch(e){}
  }
 
- function save() {
-  const data = {};
-  fields().forEach((el, i) => {
-   data[el.id || el.className + i] = el.value;
+ function restore(){
+  try{
+   const data = JSON.parse(
+    localStorage.getItem(key)||'{}'
+   );
+
+   fields().forEach((el,i)=>{
+    const k = fieldKey(el,i);
+    if(k in data) el.value=data[k];
+   });
+  }catch(e){}
+ }
+
+ window.addEventListener('load',()=>{
+  restore();
+
+  const observer = new MutationObserver(()=>{
+   restore();
   });
-  localStorage.setItem(key, JSON.stringify(data));
- }
 
- for(let i=0;i<50;i++){
-  if(document.querySelector('.skin-level') && document.querySelector('.weapon-level')) break;
-  await new Promise(r=>setTimeout(r,100));
- }
+  observer.observe(document.body,{
+   childList:true,
+   subtree:true
+  });
 
- restore();
-
- document.addEventListener('input',save);
- document.addEventListener('change',save);
-});
+  document.addEventListener('input',save);
+  document.addEventListener('change',save);
+ });
+})();
