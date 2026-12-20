@@ -52,7 +52,7 @@ window.addEventListener('load', () => {
 
    if (title.textContent.trim() === 'Luxury Vehicle Models') {
     title.textContent = 'Luxury Vehicles';
-    d.open = true;
+    d.open = false;
    }
   });
  };
