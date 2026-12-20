@@ -44,3 +44,8 @@ button {
  border-radius: 14px;
  font-size: 32px;
 }
+
+/* Hide duplicate legacy vehicle menu */
+details:not(#luxury-vehicles):has(> .legacy-vehicles) {
+ display: none !important;
+}
