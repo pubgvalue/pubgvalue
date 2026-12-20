@@ -1,42 +1,55 @@
-const ultimateSkins = [
- "Psychophage",
- "Luminous Muse",
- "Inferno Fiend",
- "Glacial Bride",
- "Spectral Swan",
- "Other Ultimate Outfit"
-];
+async function loadUltimate(){
 
-const ultimateSection = document.createElement('details');
-ultimateSection.innerHTML = '<summary>Ultimate Outfits</summary>';
+ const button = [...document.querySelectorAll('button')]
+ .find(b=>b.textContent.trim().toUpperCase()==='CALCULATE VALUE');
 
-ultimateSkins.forEach((name,i)=>{
- const card = document.createElement('div');
- card.style.cssText = 'background:#242832;padding:12px;margin:10px 0;border-radius:10px';
+ if(!button)return;
+ if(document.getElementById('ultimate-collection'))return;
 
- card.innerHTML = `
- <h3>${name}</h3>
- <select id="ultimate-${i}" class="ultimate-owned" style="width:100%">
- <option value="0">Not owned</option>
- <option value="1">Owned</option>
- </select>`;
+ const section = document.createElement('details');
+ section.id = 'ultimate-collection';
+ section.innerHTML = '<summary>Ultimate Outfits</summary>';
 
- ultimateSection.appendChild(card);
-});
+ button.before(section);
 
-document.querySelector('button').before(ultimateSection);
+ const old = document.getElementById('ultimate');
 
-const ultimateInput = document.getElementById('ultimate');
+ if(old){
+  if(old.previousElementSibling){
+   old.previousElementSibling.style.display='none';
+  }
+  old.style.display='none';
+ }
 
-if(ultimateInput){
- ultimateInput.previousElementSibling.style.display='none';
- ultimateInput.style.display='none';
+ try{
+  const response = await fetch('ultimate.json?v=40');
+  if(!response.ok)throw new Error('Database error');
+
+  const skins = await response.json();
+
+  skins.forEach((name,i)=>{
+   const card = document.createElement('div');
+
+   card.style.cssText =
+   'background:#242832;padding:12px;margin:10px 0;border-radius:10px';
+
+   const title = document.createElement('h3');
+   title.textContent = name;
+
+   const select = document.createElement('select');
+   select.id = 'ultimate-'+i;
+   select.className = 'ultimate-owned';
+
+   select.add(new Option('Not owned',0));
+   select.add(new Option('Owned',1));
+
+   card.append(title,select);
+   section.appendChild(card);
+  });
+
+ }catch(e){
+  section.append('Unable to load Ultimate Outfits.');
+ }
 }
 
-const oldCalculate = calculate;
-
-calculate = function(){
- ultimateInput.value = [...document.querySelectorAll('.ultimate-owned')]
- .filter(s=>s.value==='1').length;
- oldCalculate();
-};
+loadUltimate();
