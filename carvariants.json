@@ -1,0 +1,24 @@
+{
+ "Lamborghini": {
+  "Aventador SVJ": ["Blue", "Verde Alceo"],
+  "Estoque": ["Oro", "Metal Grey"],
+  "Urus": ["Pink", "Giallo Inti"],
+  "Centenario": ["Galassia", "Carbon Fiber"],
+  "Invencible": ["Nebula Drift", "Rosso Efesto"]
+ },
+ "Bugatti": {
+  "Veyron 16.4": ["Standard", "Shining", "Gold"],
+  "Bolide": ["Spiderlily", "Bluebolt", "Chromium"],
+  "La Voiture Noire": ["Standard", "Alloy", "Nebula", "Warrior"]
+ },
+ "McLaren": {
+  "570S": ["Raspberry", "Royal Black", "Lunar White", "Pearlescent", "Glory White", "Zenith Black"]
+ },
+ "Koenigsegg": {
+  "Jesko": ["Silver Gray", "Rainbow", "Dawn"],
+  "One:1": ["Gilt", "Cyber Nebula", "Jade", "Phoenix"]
+ },
+ "Maserati": {
+  "MC20": ["Bianco Audace", "Rosso Vincente", "Sogni"]
+ }
+}
