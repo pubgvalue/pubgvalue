@@ -1,6 +1,10 @@
 (function(){
 
 const translations = {
+"Mythic Outfits":"Mythic ruhák",
+"Account Value Calculator":"Fiókértékbecslő",
+"Regular Weapon Skins":"Normál fegyverskinek",
+"Custom Weapon Skins":"Egyedi fegyverskinek",
 "Owned":"Megvan",
 "Not owned":"Nincs meg",
 "Owned vehicles":"Birtokolt járművek",
@@ -52,7 +56,7 @@ body[data-language="hu"] .translated-label {
 }
 body[data-language="hu"] .translated-label::after {
  content:attr(data-hu);
- font-size:16px;
+ font-size:var(--original-size,16px);
 }
 #language-picker {
  display:flex;
@@ -87,7 +91,11 @@ function translate(){
 
   if(!translated)return;
 
-  el.classList.add('translated-label');
+  if(!el.style.getPropertyValue('--original-size')){
+el.style.setProperty('--original-size',
+getComputedStyle(el).fontSize);
+}
+el.classList.add('translated-label');
   el.dataset.hu=translated;
  });
 

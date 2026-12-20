@@ -1,0 +1,26 @@
+details > summary {
+ min-height:24px;
+ line-height:24px;
+ box-sizing:content-box;
+}
+
+body[data-language="hu"] summary.translated-label {
+ list-style:none;
+}
+
+body[data-language="hu"] summary.translated-label::-webkit-details-marker {
+ display:none;
+}
+
+body[data-language="hu"] summary.translated-label::before {
+ content:"▸ ";
+ font-size:var(--original-size,18px);
+}
+
+body[data-language="hu"] details[open] > summary.translated-label::before {
+ content:"▾ ";
+}
+
+body[data-language="hu"] summary.translated-label::after {
+ line-height:24px;
+}
