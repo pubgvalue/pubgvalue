@@ -14,6 +14,10 @@ async function loadWeapons(){
 
   const weapons = await response.json();
 
+ const levels = await fetch('weaponlevels.json?v=34')
+ .then(r => r.ok ? r.json() : {})
+ .catch(() => ({}));
+
   Object.entries(weapons).forEach(([type,skins])=>{
    const group = document.createElement('details');
    const summary = document.createElement('summary');
@@ -30,18 +34,18 @@ async function loadWeapons(){
     const id = ('weapon-'+type+'-'+name)
     .toLowerCase().replace(/[^a-z0-9-]/g,'-');
 
-    const max = [
+    const verifiedMax = levels[type]?.[name]; const max = verifiedMax ?? ([
      'Sealed Nether',
      'Tidal Embrace',
      'Roaring Immolation'
-    ].includes(name) ? 8 : 7;
+    ].includes(name) ? 8 : 7);
 
     card.innerHTML = `
-    <h3>${name} ${type}</h3>
+    <h3>${name} ${type}</h3>${verifiedMax?"":"<small>Maximum level unverified</small>"}
     <select id="${id}" class="weapon-level" style="width:100%">
     <option value="0">Not owned</option>
     ${Array.from({length:max},(_,i)=>
-     `<option value="${i+1}">Level ${i+1}</option>`
+     `<option value="${i+1}">Level ${i+1}${verifiedMax && i+1===max?" - MAX":""}</option>`
     ).join('')}
     </select>`;
 
