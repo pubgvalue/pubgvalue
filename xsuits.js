@@ -21,7 +21,7 @@ async function loadSkins(){
  }
 
  try{
-  const response = await fetch('skins.json?v=36');
+  const response = await fetch('skins.json?v=38');
 
   if(!response.ok)throw new Error('Database unavailable');
 

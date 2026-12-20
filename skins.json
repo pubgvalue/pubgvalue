@@ -12,7 +12,7 @@
     "name": "Blood Raven X-Suit",
     "category": "xsuit",
     "image": "images/bloodraven.jpg",
-    "max": 6,
+    "max": null,
     "price": 40
   },
   {
@@ -20,7 +20,7 @@
     "name": "Poseidon X-Suit",
     "category": "xsuit",
     "image": "images/poseidon.jpg",
-    "max": null,
+    "max": 7,
     "price": 40
   },
   {
@@ -28,7 +28,7 @@
     "name": "Silvanus X-Suit",
     "category": "xsuit",
     "image": "images/silvanus.jpg",
-    "max": null,
+    "max": 7,
     "price": 40
   },
   {
@@ -36,7 +36,7 @@
     "name": "Avalanche X-Suit",
     "category": "xsuit",
     "image": "images/avalanche.jpg",
-    "max": null,
+    "max": 7,
     "price": 40
   },
   {
@@ -92,7 +92,7 @@
     "name": "Galadria X-Suit",
     "category": "xsuit",
     "image": "images/galadria.jpg",
-    "max": null,
+    "max": 7,
     "price": 40
   },
   {
@@ -100,7 +100,7 @@
     "name": "Anukhra X-Suit",
     "category": "xsuit",
     "image": "images/anukhra.jpg",
-    "max": null,
+    "max": 7,
     "price": 40
   },
   {
@@ -108,7 +108,7 @@
     "name": "Dravion X-Suit",
     "category": "xsuit",
     "image": "images/dravion.jpg",
-    "max": null,
+    "max": 7,
     "price": 40
   },
   {
@@ -116,7 +116,7 @@
     "name": "Phoenixtra X-Suit",
     "category": "xsuit",
     "image": "images/phoenixtra.jpg",
-    "max": null,
+    "max": 7,
     "price": 40
   },
   {
@@ -124,7 +124,7 @@
     "name": "Druvaen X-Suit",
     "category": "xsuit",
     "image": "images/druvaen.jpg",
-    "max": null,
+    "max": 7,
     "price": 40
   },
   {
