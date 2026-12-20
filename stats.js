@@ -10,14 +10,17 @@
   const weapons = [...document.querySelectorAll('.weapon-level')]
    .filter(el=>Number(el.value)>0);
 
-  const maxed = weapons.filter(el=>
-   Number(el.value) === Math.max(
-    ...[...el.options].map(o=>Number(o.value))
-   )
-  );
-
   const custom = weapons.filter(el=>
    el.id.startsWith('custom-weapon-')
+  );
+
+  const maxed = weapons.filter(el=>
+   Number(el.dataset.verifiedMax)>0 &&
+   Number(el.value)===Number(el.dataset.verifiedMax)
+  );
+
+  const unknown = weapons.filter(el=>
+   !Number(el.dataset.verifiedMax)
   );
 
   const regular = [...document.querySelectorAll('input[id^="regular-"]')]
@@ -34,9 +37,11 @@
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
   ${[
    ['Upgradeable Weapons',weapons.length],
-   ['Maxed Weapons',maxed.length],
+   ['Confirmed MAX Weapons',maxed.length],
+   ['Unverified Max Levels',unknown.length],
    ['Regular Skins',regular],
-   ['Custom Weapons',custom.length]
+   ['Custom Weapons',custom.length],
+   ['Total Weapon Skins',weapons.length+regular]
   ].map(([name,count])=>`
    <div style="background:#242832;padding:12px;border-radius:10px">
     <strong style="font-size:26px;color:#ffbf00">${count}</strong>
@@ -44,8 +49,6 @@
    </div>
   `).join('')}
   </div>
-
-  <h3>Total weapon skins: ${weapons.length+regular}</h3>
   `;
 
   report.prepend(stats);

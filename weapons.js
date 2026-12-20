@@ -42,7 +42,7 @@ async function loadWeapons(){
 
     card.innerHTML = `
     <h3>${name} ${type}</h3>${verifiedMax?"":"<small>Maximum level unverified</small>"}
-    <select id="${id}" class="weapon-level" style="width:100%">
+    <select id="${id}" class="weapon-level" data-verified-max="${verifiedMax || 0}" style="width:100%">
     <option value="0">Not owned</option>
     ${Array.from({length:max},(_,i)=>
      `<option value="${i+1}">Level ${i+1}${verifiedMax && i+1===max?" - MAX":""}</option>`
