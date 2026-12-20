@@ -4,25 +4,6 @@
   "target_samples": 200,
   "listings": [
     {
-      "listing_id": "304134082",
-      "source": "PlayerAuctions",
-      "url": "https://www.playerauctions.com/pubg-mobile-account/304134082a/",
-      "research_date": "2026-12-20",
-      "region": "unknown",
-      "asking_price": 14.99,
-      "sold_price": null,
-      "status": "asking_price_only",
-      "weapons": [
-        {
-          "type": "M416",
-          "skin": "Glacier",
-          "level": 1
-        }
-      ],
-      "notes": "Honey Badger Lv.1",
-      "source_verified": false
-    },
-    {
       "listing_id": "298938575",
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/298938575a/",
@@ -58,25 +39,6 @@
         }
       ],
       "notes": "6 year old account",
-      "source_verified": false
-    },
-    {
-      "listing_id": "298927214",
-      "source": "PlayerAuctions",
-      "url": "https://www.playerauctions.com/pubg-mobile-account/298927214a/",
-      "research_date": "2026-12-20",
-      "region": "unknown",
-      "asking_price": 120,
-      "sold_price": null,
-      "status": "asking_price_only",
-      "weapons": [
-        {
-          "type": "M416",
-          "skin": "Glacier",
-          "level": 6
-        }
-      ],
-      "notes": "Crimson Lv.4, X-Suits",
       "source_verified": false
     },
     {
@@ -238,7 +200,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/304770956a/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "EU",
       "asking_price": 15,
       "sold_price": null,
@@ -254,31 +216,11 @@
       "notes": "3 Mythic sets"
     },
     {
-      "listing_id": "304607549",
-      "source": "PlayerAuctions",
-      "url": "https://www.playerauctions.com/pubg-mobile-account/304607549a/",
-      "research_date": "2026-12-20",
-      "source_verified": true,
-      "region": "ASIA",
-      "asking_price": 16,
-      "sold_price": null,
-      "status": "asking_price_only",
-      "upgradeable_count": null,
-      "weapons": [
-        {
-          "type": "M416",
-          "skin": "Glacier",
-          "level": 2
-        }
-      ],
-      "notes": "M762 Lv.1"
-    },
-    {
       "listing_id": "304145145",
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/304145145a/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "Global",
       "asking_price": 19.99,
       "sold_price": null,
@@ -298,7 +240,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/304918550a/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "EU",
       "asking_price": 110,
       "sold_price": null,
@@ -318,7 +260,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/303939690a/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "region": "EU",
       "asking_price": 85,
       "sold_price": null,
@@ -332,6 +274,139 @@
         }
       ],
       "notes": "M762 Lv.3, AKM Lv.2"
+    },
+    {
+      "listing_id": "304134082",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/304134082a%21lv46--m416-glacier-lv1--honey-badger-sweet-frost-l/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "Global",
+      "asking_price": 14.99,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 1
+        }
+      ],
+      "notes": "Honey Badger Lv.1"
+    },
+    {
+      "listing_id": "300726790",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/300726790a%21m416-glacier-lv1--mf-15--account-lv76--mythic-helm/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "NA",
+      "asking_price": 16,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 1
+        }
+      ],
+      "notes": "Mythic Fashion 15"
+    },
+    {
+      "listing_id": "304607549",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/304607549a%21m416-glacier-lv2--m762-lv1--1-mythic-set--level-63/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "Asia",
+      "asking_price": 16,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 2
+        }
+      ],
+      "notes": "M762 Lv.1"
+    },
+    {
+      "listing_id": "300497910",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/300497910a%21m416-glacier-lv2--akm-lv1--s18-kill-message--accou/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "EU",
+      "asking_price": 18,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 2
+        }
+      ],
+      "notes": "AKM Lv.1, 4 Mythic sets"
+    },
+    {
+      "listing_id": "298927214",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/298927214a%21lv-71--m416-glacier-lv-6--m416-crimson-lv-4--akm-p/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "Global",
+      "asking_price": 120,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 6
+        }
+      ],
+      "notes": "Crimson Lv.4, 3 X-Suits"
+    },
+    {
+      "listing_id": "296086454",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/296086454a%21m416-glacier-lv-7-l--82-high-level--season-4-face-/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "EU",
+      "asking_price": 165,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        }
+      ],
+      "notes": "2 X-Suits, Collection Lv.64"
+    },
+    {
+      "listing_id": "297992218",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/297992218a%21lv-74--m416-glacier-lv-7--ump45-cryofrost-lv-4--ak/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "region": "Global",
+      "asking_price": 170,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        }
+      ],
+      "notes": "44 weapon lab, 3 X-Suits"
     }
   ]
 }
