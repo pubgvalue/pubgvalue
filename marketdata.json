@@ -86,36 +86,6 @@
       "notes": "26 upgradeable weapons"
     },
     {
-      "listing_id": "298408470",
-      "source": "PlayerAuctions",
-      "url": "https://www.playerauctions.com/pubg-mobile-account/298408470a/",
-      "research_date": "2026-12-20",
-      "source_verified": false,
-      "region": "Global",
-      "account_level": 84,
-      "asking_price": 500,
-      "sold_price": null,
-      "status": "expired_listing",
-      "weapons": [
-        {
-          "type": "M416",
-          "skin": "Glacier",
-          "level": 7
-        },
-        {
-          "type": "M416",
-          "skin": "Roaring Immolation",
-          "level": 7
-        },
-        {
-          "type": "M416",
-          "skin": "The Fool",
-          "level": 7
-        }
-      ],
-      "notes": "65 upgradeable weapons, 9 X-Suits"
-    },
-    {
       "listing_id": "299050194",
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/299050194a/",
@@ -139,36 +109,6 @@
         }
       ],
       "notes": "Lamborghini, Fiery Mummy"
-    },
-    {
-      "listing_id": "298428556",
-      "source": "PlayerAuctions",
-      "url": "https://www.playerauctions.com/pubg-mobile-account/298428556a/",
-      "research_date": "2026-12-20",
-      "source_verified": false,
-      "region": "Global",
-      "account_level": 74,
-      "asking_price": 1200,
-      "sold_price": null,
-      "status": "expired_listing",
-      "weapons": [
-        {
-          "type": "M416",
-          "skin": "Glacier",
-          "level": 7
-        },
-        {
-          "type": "M416",
-          "skin": "The Fool",
-          "level": 7
-        },
-        {
-          "type": "M416",
-          "skin": "Sealed Nether",
-          "level": 7
-        }
-      ],
-      "notes": "112 upgradeable weapons, 16 sports cars"
     },
     {
       "listing_id": "304770956",
@@ -209,26 +149,6 @@
         }
       ],
       "notes": "Collection level 25"
-    },
-    {
-      "listing_id": "304918550",
-      "source": "PlayerAuctions",
-      "url": "https://www.playerauctions.com/pubg-mobile-account/304918550a/",
-      "research_date": "2026-12-20",
-      "source_verified": false,
-      "region": "EU",
-      "asking_price": 110,
-      "sold_price": null,
-      "status": "asking_price_only",
-      "upgradeable_count": null,
-      "weapons": [
-        {
-          "type": "M416",
-          "skin": "Glacier",
-          "level": 6
-        }
-      ],
-      "notes": "X-Suit Lv.1, Ultimate"
     },
     {
       "listing_id": "303939690",
@@ -441,17 +361,16 @@
       ]
     },
     {
-      "listing_id": "296086454",
+      "listing_id": "293921525",
       "source": "PlayerAuctions",
-      "url": "https://www.playerauctions.com/pubg-mobile-account/296086454a%21m416-glacier-lv-7-l--82-high-level--season-4-face-/",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/293921525a%2119-pubg-mobile-global-account--xsuit--glacier-m416/",
       "research_date": "2026-12-20",
       "source_verified": false,
-      "asking_price": 165,
+      "asking_price": 250,
       "sold_price": null,
       "status": "historical_asking_price",
+      "xsuit_count": null,
       "upgradeable_count": null,
-      "xsuit_count": 2,
-      "collection_level": 64,
       "weapons": [
         {
           "type": "M416",
@@ -461,16 +380,33 @@
       ]
     },
     {
+      "listing_id": "298862162",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/298862162a%21m416-glacier-lv4-kill-msg-6-kill-msg-guns-ultimate/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 50,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "xsuit_count": 1,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 4
+        }
+      ]
+    },
+    {
       "listing_id": "294220832",
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/294220832a%2122-pubg-mobile-global-account--glacier-m416-lv5--x/",
       "research_date": "2026-12-20",
-      "source_verified": false,
+      "source_verified": true,
       "asking_price": 87,
       "sold_price": null,
-      "status": "historical_asking_price",
+      "status": "asking_price_only",
       "xsuit_count": 1,
-      "upgradeable_count": 17,
       "weapons": [
         {
           "type": "M416",
@@ -480,16 +416,33 @@
       ]
     },
     {
+      "listing_id": "304918550",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/304918550a%21m416-glacier-lv6--akmump-glacier-kill-message--10-/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 110,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "xsuit_count": 1,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 6
+        }
+      ]
+    },
+    {
       "listing_id": "298927214",
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/298927214a%21lv-71--m416-glacier-lv-6--m416-crimson-lv-4--akm-p/",
       "research_date": "2026-12-20",
-      "source_verified": false,
+      "source_verified": true,
       "asking_price": 120,
       "sold_price": null,
-      "status": "historical_asking_price",
+      "status": "asking_price_only",
       "xsuit_count": 3,
-      "upgradeable_count": null,
       "weapons": [
         {
           "type": "M416",
@@ -503,12 +456,29 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/298973212a%21m416-glacier-max--lv4-xsuit--2-lv2-xsuits--4-lv3-g/",
       "research_date": "2026-12-20",
-      "source_verified": false,
+      "source_verified": true,
       "asking_price": 130,
       "sold_price": null,
-      "status": "historical_asking_price",
+      "status": "asking_price_only",
       "xsuit_count": 3,
-      "upgradeable_count": null,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        }
+      ]
+    },
+    {
+      "listing_id": "296086454",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/296086454a%21m416-glacier-lv-7-l--82-high-level--season-4-face-/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 165,
+      "sold_price": null,
+      "status": "asking_price_only",
+      "xsuit_count": 2,
       "weapons": [
         {
           "type": "M416",
@@ -522,12 +492,11 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/295689037a%21rare-pubg-account---glacier-m416-final-form--x-sui/",
       "research_date": "2026-12-20",
-      "source_verified": false,
+      "source_verified": true,
       "asking_price": 200,
       "sold_price": null,
-      "status": "historical_asking_price",
+      "status": "asking_price_only",
       "xsuit_count": null,
-      "upgradeable_count": 23,
       "weapons": [
         {
           "type": "M416",
@@ -537,16 +506,33 @@
       ]
     },
     {
-      "listing_id": "293921525",
+      "listing_id": "298408470",
       "source": "PlayerAuctions",
-      "url": "https://www.playerauctions.com/pubg-mobile-account/293921525a%2119-pubg-mobile-global-account--xsuit--glacier-m416/",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/298408470a%21lv-84--m416-glacierroaringthe-fool-lvl-7--65-lab--/",
       "research_date": "2026-12-20",
-      "source_verified": false,
-      "asking_price": 250,
+      "source_verified": true,
+      "asking_price": 500,
       "sold_price": null,
-      "status": "historical_asking_price",
+      "status": "asking_price_only",
+      "xsuit_count": 9,
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        }
+      ]
+    },
+    {
+      "listing_id": "298428556",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/298428556a%21lv-74--m416-glacierthe-foolsealed-lv-7--aug-nyxena/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 1200,
+      "sold_price": null,
+      "status": "asking_price_only",
       "xsuit_count": null,
-      "upgradeable_count": null,
       "weapons": [
         {
           "type": "M416",
