@@ -1,6 +1,6 @@
 async function loadCarVariants(){
 
- const response = await fetch('carvariants.json?v=43');
+ const response = await fetch('carvariants.json?v=44');
  if(!response.ok)return;
 
  const data = await response.json();

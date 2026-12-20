@@ -140,5 +140,100 @@
       "Rubystar",
       "Galaxy Spark"
     ]
+  },
+  "Ferrari": {
+    "LaFerrari": [
+      "Crimson Nebula",
+      "Rosso Corsa",
+      "Nero Daytona",
+      "Scarlet Glory"
+    ],
+    "SF90 XX Spider": [
+      "Rosso Corsa",
+      "Metallic White",
+      "Racing Stripe"
+    ]
+  },
+  "Bentley": {
+    "Batur": [
+      "Solar Pulse",
+      "Bonneville Pearlescent Silver",
+      "Holoprism"
+    ],
+    "Bentayga": [
+      "Galaxy Glitter",
+      "Magnetic",
+      "Snow Quartz",
+      "Prismatic"
+    ],
+    "Flying Spur": [
+      "Nebula",
+      "Damson over Silver Storm",
+      "Kingfisher",
+      "Golden Glimmer"
+    ],
+    "Continental GT": [
+      "Holocrystal",
+      "Tanzanite Purple",
+      "Verdant",
+      "Silver Flash",
+      "Ice Wave"
+    ]
+  },
+  "Pagani": {
+    "Imola": [
+      "Grigio Montecarlo",
+      "Crystal Clear Carbon",
+      "Arctic Aegis",
+      "Nebula Dream"
+    ],
+    "Zonda R": [
+      "Tricolore Carbon",
+      "Bianco Benny",
+      "Melodic Midnight"
+    ]
+  },
+  "Apollo": {
+    "Intensa Emozione": [
+      "Tempest",
+      "Showdown",
+      "Phantom Violet",
+      "Molten Inferno"
+    ],
+    "Project EVO": [
+      "Glacier",
+      "Sunset",
+      "Radiant Gold"
+    ]
+  },
+  "Lotus": {
+    "Emira": [
+      "Deep Grove",
+      "Azure Drift"
+    ],
+    "Emeya": [
+      "Golden Sprint",
+      "Purple Volt"
+    ]
+  },
+  "Tesla": {
+    "Roadster": [
+      "Diamond",
+      "Amethyst",
+      "Digital Water"
+    ]
+  },
+  "Ducati": {
+    "Panigale V4S": [
+      "Standard",
+      "Crimson Storm",
+      "Swift Mirage",
+      "Black Phantom"
+    ]
+  },
+  "Honor": {
+    "Moonflutter Surge": [
+      "Convertible"
+    ]
   }
 }
