@@ -39,3 +39,30 @@ async function loadCars(){
  document.querySelector('button').before(section);
 }
 loadCars();
+
+window.addEventListener('load', () => {
+ const fixCars = () => {
+  document.querySelectorAll('details').forEach(d => {
+   const title = d.querySelector('summary');
+   if (!title) return;
+
+   if (title.textContent.trim() === 'Luxury Vehicles') {
+    d.style.display = 'none';
+   }
+
+   if (title.textContent.trim() === 'Luxury Vehicle Models') {
+    title.textContent = 'Luxury Vehicles';
+    d.open = true;
+   }
+  });
+ };
+
+ const timer = setInterval(() => {
+  if (document.querySelector('[id^="car-"]')) {
+   clearInterval(timer);
+   fixCars();
+  }
+ }, 200);
+
+ setTimeout(() => clearInterval(timer), 10000);
+});
