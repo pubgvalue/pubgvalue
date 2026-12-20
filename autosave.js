@@ -1,50 +1,56 @@
 (function(){
  const key = 'pubgvalue_collection_v2';
+ const restored = new WeakSet();
 
- function fields(){
-  return document.querySelectorAll('input, select');
- }
-
- function fieldKey(el,i){
-  return el.id || el.className+'-'+i;
- }
-
- function save(){
+ function read(){
   try{
-   const data = {};
-   fields().forEach((el,i)=>{
-    data[fieldKey(el,i)] = el.value;
-   });
+   return JSON.parse(localStorage.getItem(key)||'{}');
+  }catch(e){return {};}
+ }
+
+ function restore(){
+  const data = read();
+
+  document.querySelectorAll('input[id],select[id]').forEach(el=>{
+   if(restored.has(el)) return;
+
+   if(el.id in data){
+    if(el.tagName === 'SELECT'){
+     const valid = Array.from(el.options).some(
+      o=>o.value===String(data[el.id])
+     );
+     if(!valid) return;
+    }
+    el.value = data[el.id];
+   }
+
+   restored.add(el);
+  });
+ }
+
+ function save(e){
+  const el = e.target;
+
+  if(!el.matches('input[id],select[id]')) return;
+
+  restored.add(el);
+
+  try{
+   const data = read();
+   data[el.id] = el.value;
    localStorage.setItem(key,JSON.stringify(data));
   }catch(e){}
  }
 
- function restore(){
-  try{
-   const data = JSON.parse(
-    localStorage.getItem(key)||'{}'
-   );
+ document.addEventListener('input',save,true);
+ document.addEventListener('change',save,true);
 
-   fields().forEach((el,i)=>{
-    const k = fieldKey(el,i);
-    if(k in data) el.value=data[k];
-   });
-  }catch(e){}
- }
+ restore();
 
- window.addEventListener('load',()=>{
-  restore();
+ const observer = new MutationObserver(restore);
 
-  const observer = new MutationObserver(()=>{
-   restore();
-  });
-
-  observer.observe(document.body,{
-   childList:true,
-   subtree:true
-  });
-
-  document.addEventListener('input',save);
-  document.addEventListener('change',save);
+ observer.observe(document.body,{
+  childList:true,
+  subtree:true
  });
 })();
