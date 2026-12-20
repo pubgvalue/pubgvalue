@@ -1,4 +1,4 @@
-window.addEventListener('load',()=>{
+document.addEventListener('DOMContentLoaded',()=>{
  document.querySelectorAll('h2').forEach(h=>{
   if(h.textContent === 'Account Value Calculator') return;
 
