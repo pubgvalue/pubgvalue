@@ -28,7 +28,7 @@ async function loadCars(){
  button.before(section);
 
  try{
-  const response = await fetch('cars.json?v=29');
+  const response = await fetch('cars.json?v=41');
   if(!response.ok) throw new Error('Database error');
 
   const cars = await response.json();

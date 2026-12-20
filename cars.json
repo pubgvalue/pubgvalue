@@ -1,13 +1,85 @@
 {
- "Honor": ["Moonflutter Surge"],
- "Bugatti": ["Chiron", "La Voiture Noire"],
- "Lamborghini": ["Aventador SVJ", "Urus", "Estoque"],
- "McLaren": ["570S"],
- "Aston Martin": ["DBS", "DBX", "Valkyrie"],
- "Koenigsegg": ["Jesko", "Gemera"],
- "Bentley": ["Batur", "Continental GT", "Bentayga", "Flying Spur"],
- "Pagani": ["Huayra", "Imola"],
- "Lotus": ["Eletre", "Emira"],
- "Maserati": ["MC20", "Levante"],
- "Tesla": ["Model Y", "Roadster"]
+  "Honor": [
+    "Moonflutter Surge"
+  ],
+  "Bugatti": [
+    "Chiron",
+    "La Voiture Noire",
+    "Veyron 16.4",
+    "Bolide"
+  ],
+  "Lamborghini": [
+    "Aventador SVJ",
+    "Urus",
+    "Estoque",
+    "Centenario",
+    "Invencible"
+  ],
+  "McLaren": [
+    "570S",
+    "P1",
+    "Formula 1 Team Race Car"
+  ],
+  "Aston Martin": [
+    "DBS",
+    "DBX",
+    "Valkyrie",
+    "DBX707",
+    "DBS Volante"
+  ],
+  "Koenigsegg": [
+    "Jesko",
+    "Gemera",
+    "One:1"
+  ],
+  "Bentley": [
+    "Batur",
+    "Continental GT",
+    "Bentayga",
+    "Flying Spur"
+  ],
+  "Pagani": [
+    "Huayra",
+    "Imola",
+    "Zonda R"
+  ],
+  "Lotus": [
+    "Eletre",
+    "Emira",
+    "Emeya"
+  ],
+  "Maserati": [
+    "MC20",
+    "Levante"
+  ],
+  "Tesla": [
+    "Model Y",
+    "Roadster"
+  ],
+  "Dodge": [
+    "Challenger SRT Hellcat",
+    "Charger SRT Hellcat",
+    "Hornet"
+  ],
+  "SSC": [
+    "Tuatara",
+    "Tuatara Striker"
+  ],
+  "Porsche": [
+    "Panamera Turbo S",
+    "Cayenne Turbo GT",
+    "918 Spyder",
+    "911 Carrera 4 GTS Cabriolet"
+  ],
+  "Ferrari": [
+    "LaFerrari",
+    "SF90 XX Spider"
+  ],
+  "Apollo": [
+    "Intensa Emozione",
+    "Project EVO"
+  ],
+  "Ducati": [
+    "Panigale V4S"
+  ]
 }
