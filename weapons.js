@@ -1,59 +1,42 @@
-const weapons = [
- {name:"Glacier M416",image:"glacier.jpg",max:7},
- {name:"Sealed Nether M416",image:"sealednether.jpg",max:7},
- {name:"The Fool M416",image:"thefool.jpg",max:7},
- {name:"Lizard Roar M416",image:"lizardroar.jpg",max:7},
- {name:"Glacier AKM",image:"glacierakm.jpg",max:7}
-];
+async function loadWeapons(){
+ const response = await fetch('weapons.json');
+ const weapons = await response.json();
 
-const weaponSection = document.createElement('div');
-weaponSection.innerHTML = '<h2>Upgradeable Weapons</h2>';
-weaponSection.style.color = '#ffbf00';
+ const section = document.createElement('div');
+ section.innerHTML = '<h2>Upgradeable Weapons</h2>';
 
-weapons.forEach(w => {
- const card = document.createElement('div');
- card.style.cssText = 'background:#242832;padding:15px;margin:12px 0;border-radius:12px';
+ Object.entries(weapons).forEach(([type,skins])=>{
+  const group = document.createElement('details');
+  const summary = document.createElement('summary');
 
- let options = '<option value="0">Not owned</option>';
+  summary.textContent = type;
+  group.appendChild(summary);
 
- for(let i=1;i<=w.max;i++){
-  options += `<option value="${i}">Level ${i}</option>`;
- }
+  skins.forEach(name=>{
+   const card = document.createElement('div');
+   card.style.cssText =
+   'background:#242832;padding:12px;margin:10px 0;border-radius:10px';
 
- card.innerHTML = `
- <img src="images/${w.image}"
- onerror="this.style.display='none'"
- style="width:100%;height:160px;object-fit:contain">
- <h3>${w.name}</h3>
- <select class="weapon-level"
- style="width:100%;padding:12px;border-radius:8px">
- ${options}
- </select>`;
+   const id = ('weapon-'+type+'-'+name)
+   .toLowerCase().replace(/[^a-z0-9-]/g,'-');
 
- weaponSection.appendChild(card);
-});
+   card.innerHTML = `
+   <h3>${name} ${type}</h3>
+   <select id="${id}" class="weapon-level"
+   style="width:100%">
+   <option value="0">Not owned</option>
+   ${Array.from({length:7},(_,i)=>
+   `<option value="${i+1}">Level ${i+1}</option>`
+   ).join('')}
+   </select>`;
 
-document.querySelector('button').before(weaponSection);
+   group.appendChild(card);
+  });
 
-calculate = function(){
- const xp = [0,40,65,90,130,180,250,350];
- const wp = [0,15,25,40,60,85,120,180];
-
- let value = 0;
-
- document.querySelectorAll('.skin-level').forEach(s=>{
-  value += xp[Number(s.value)] || 0;
+  section.appendChild(group);
  });
 
- document.querySelectorAll('.weapon-level').forEach(s=>{
-  value += wp[Number(s.value)] || 0;
- });
+ document.querySelector('button').before(section);
+}
 
- value += n('ultimate')*60 +
- n('mythic')*5 +
- n('car')*100;
-
- document.getElementById('result').textContent =
- '$'+Math.round(value*0.8)+
- ' - $'+Math.round(value*1.2);
-};
+loadWeapons();

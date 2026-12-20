@@ -26,7 +26,7 @@ window.addEventListener('load', async () => {
  }
 
  for(let i=0;i<50;i++){
-  if(document.querySelector('.skin-level')) break;
+  if(document.querySelector('.skin-level') && document.querySelector('.weapon-level')) break;
   await new Promise(r=>setTimeout(r,100));
  }
 
