@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PUBG Value</title>
+<style>
+* { box-sizing: border-box; }
+body {
+ background: #101218;
+ color: white;
+ font-family: Arial, sans-serif;
+ padding: 20px;
+ max-width: 500px;
+ margin: auto;
+}
+h1 { color: #ffbf00; text-align: center; }
+p { color: #aaa; text-align: center; }
+label { display: block; margin-top: 18px; }
+input {
+ width: 100%;
+ padding: 12px;
+ margin-top: 6px;
+ background: #242832;
+ color: white;
+ border: 1px solid #444;
+ border-radius: 8px;
+ font-size: 16px;
+}
+button {
+ width: 100%;
+ padding: 16px;
+ background: #ffbf00;
+ color: black;
+ border: none;
+ border-radius: 10px;
+ font-size: 18px;
+ font-weight: bold;
+ margin-top: 25px;
+}
+#result {
+ text-align: center;
+ color: #ffbf00;
+ font-size: 30px;
+ margin-top: 25px;
+}
+</style>
+<link rel="stylesheet" href="design.css"></head>
+<body>
+<h1>PUBG VALUE</h1>
+<p>Account Value Calculator</p>
+
+<label>X-Suits</label>
+<input id="xsuit" type="number" min="0" value="0">
+
+<label>Max Level X-Suits</label>
+<input id="maxxsuit" type="number" min="0" value="0">
+
+<label>Ultimate Outfits</label>
+<input id="ultimate" type="number" min="0" value="0">
+
+<label>Mythic Outfits</label>
+<input id="mythic" type="number" min="0" value="0">
+
+<label>Upgradeable Weapons</label>
+<input id="weapon" type="number" min="0" value="0">
+
+<label>Max Level Weapons</label>
+<input id="maxweapon" type="number" min="0" value="0">
+
+<label>Luxury Vehicles</label>
+<input id="car" type="number" min="0" value="0">
+
+<button onclick="calculate()">CALCULATE VALUE</button>
+
+<div id="result">$0</div>
+<p>Demo estimate - not verified market value.</p>
+
+<script>
+function n(id) {
+ return Math.max(0, Math.floor(Number(document.getElementById(id).value) || 0));
+}
+function calculate() {
+ let value =
+ n('xsuit') * 100 +
+ n('maxxsuit') * 250 +
+ n('ultimate') * 60 +
+ n('mythic') * 5 +
+ n('weapon') * 20 +
+ n('maxweapon') * 80 +
+ n('car') * 100;
+
+ document.getElementById('result').textContent =
+ '$' + Math.round(value * 0.8) +
+ ' - $' + Math.round(value * 1.2);
+}
+</script>
+<script src="xsuits.js"></script><script src="pricing.js"></script><script src="weapons.js"></script><script src="collection.js"></script><script src="design.js"></script></body>
+</html>

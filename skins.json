@@ -1,0 +1,26 @@
+[
+  {
+    "id": "pharaoh",
+    "name": "Golden Pharaoh X-Suit",
+    "category": "xsuit",
+    "image": "images/pharaoh.jpg"
+  },
+  {
+    "id": "bloodraven",
+    "name": "Blood Raven X-Suit",
+    "category": "xsuit",
+    "image": "images/bloodraven.jpg"
+  },
+  {
+    "id": "poseidon",
+    "name": "Poseidon X-Suit",
+    "category": "xsuit",
+    "image": "images/poseidon.jpg"
+  },
+  {
+    "id": "silvanus",
+    "name": "Silvanus X-Suit",
+    "category": "xsuit",
+    "image": "images/silvanus.jpg"
+  }
+]
