@@ -20,6 +20,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  });
 
  const search = document.createElement('input');
+ search.id='skin-search';
  search.placeholder = 'Search skins and vehicles...';
  document.querySelector('h1').after(search);
 

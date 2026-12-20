@@ -11,7 +11,7 @@
   if(!heading)return;
 
   const search = [...document.querySelectorAll('input')]
-  .find(el=>el.type==='search' ||
+  .find(el=>el.id==='skin-search' || el.type==='search' ||
    /search/i.test(el.placeholder||''));
 
   const anchor = search &&

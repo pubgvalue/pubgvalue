@@ -24,3 +24,30 @@ body[data-language="hu"] details[open] > summary.translated-label::before {
 body[data-language="hu"] summary.translated-label::after {
  line-height:24px;
 }
+
+details > summary {
+ display:block!important;
+ list-style:none!important;
+ min-height:24px!important;
+ line-height:24px!important;
+}
+
+details > summary::-webkit-details-marker {
+ display:none!important;
+}
+
+details > summary::before {
+ content:"▶ "!important;
+ font-size:14px!important;
+ line-height:24px!important;
+}
+
+details[open] > summary::before {
+ content:"▼ "!important;
+}
+
+body[data-language="hu"] summary.translated-label::after {
+ display:inline-block;
+ vertical-align:top;
+ line-height:24px!important;
+}

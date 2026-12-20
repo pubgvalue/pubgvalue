@@ -47,7 +47,7 @@ function refresh(){
   const original=el.dataset.originalPlaceholder;
 
   el.placeholder=hu
-   ?original.replace(/^Search/i,'Keresés')
+   ?(el.id==='skin-search'?'Skinek és járművek keresése...':original.replace(/^Search/i,'Keresés'))
    :original;
  });
 }
