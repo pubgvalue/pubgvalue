@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pubgvalue.github.io/pubgvalue/sitemap.xml
