@@ -23,7 +23,7 @@
   }
  }
 
- window.addEventListener('load',()=>{
+ document.addEventListener('DOMContentLoaded',()=>{
   movePlayer();
 
   const observer = new MutationObserver(movePlayer);

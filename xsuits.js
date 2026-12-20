@@ -60,4 +60,4 @@ async function loadSkins(){
  }
 }
 
-window.addEventListener('load',loadSkins);
+document.addEventListener('DOMContentLoaded',loadSkins);

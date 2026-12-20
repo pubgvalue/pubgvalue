@@ -98,3 +98,9 @@ label:has(+ #car) {
  display:none!important;
 }
 
+
+/* Hide obsolete vehicle collection early */
+details:not(#luxury-vehicles):has(> div > .car-count:not([id^="car-"])) {
+ display:none!important;
+}
+
