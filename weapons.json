@@ -53,12 +53,15 @@
     "Luminous Muse",
     "Skeletal Carver",
     "Soulspecter Shredder",
-    "Phantasia Siren"
+    "Phantasia Siren",
+    "Little Pony"
   ],
   "AWM": [
     "Field Commander",
     "Godzilla",
-    "Valor's Requiem"
+    "Valor's Requiem",
+    "Purple Vengeance",
+    "Rainbow Drake"
   ],
   "Kar98k": [
     "Terror Fang",
@@ -156,5 +159,12 @@
   ],
   "DP-28": [
     "Enigmatic Hunter"
+  ],
+  "M249": [
+    "Moondrop Eterna",
+    "Party Parcel"
+  ],
+  "Mini14": [
+    "Icicle"
   ]
 }
