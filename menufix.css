@@ -104,3 +104,24 @@ details:not(#luxury-vehicles):has(> div > .car-count:not([id^="car-"])) {
  display:none!important;
 }
 
+
+/* Stable initial menu layout */
+body details {
+ padding:15px!important;
+ margin:15px 0!important;
+}
+
+body details > summary {
+ min-height:28px!important;
+ line-height:28px!important;
+ font-size:18px!important;
+ margin:0!important;
+}
+
+body p.translated-label,
+body > p {
+ font-size:16px!important;
+ line-height:22px!important;
+ margin:16px 0!important;
+}
+
