@@ -408,24 +408,6 @@
       ]
     },
     {
-      "listing_id": "298973212",
-      "source": "PlayerAuctions",
-      "url": "https://www.playerauctions.com/pubg-mobile-account/298973212a%21m416-glacier-max--lv4-xsuit--2-lv2-xsuits--4-lv3-g/",
-      "research_date": "2026-12-20",
-      "source_verified": false,
-      "asking_price": 130,
-      "sold_price": null,
-      "status": "asking_price_only",
-      "xsuit_count": 3,
-      "weapons": [
-        {
-          "type": "M416",
-          "skin": "Glacier",
-          "level": 7
-        }
-      ]
-    },
-    {
       "listing_id": "296086454",
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/296086454a%21m416-glacier-lv-7-l--82-high-level--season-4-face-/",
@@ -502,7 +484,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/295841030a%21m416-the-fool-lv7-max--phoenixtra-x-suit-lv2--9-la/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "asking_price": 100,
       "sold_price": null,
       "status": "historical_asking_price",
@@ -522,7 +504,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/293921525a%2119-pubg-mobile-global-account--xsuit--glacier-m416/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "asking_price": 250,
       "sold_price": null,
       "status": "historical_asking_price",
@@ -547,7 +529,7 @@
       "source": "PlayerAuctions",
       "url": "https://www.playerauctions.com/pubg-mobile-account/299050194a%21pubg-mobile-stacked-acc--level-86--m416-the-fool--/",
       "research_date": "2026-12-20",
-      "source_verified": true,
+      "source_verified": false,
       "asking_price": 650,
       "sold_price": null,
       "status": "historical_asking_price",
@@ -564,6 +546,129 @@
           "type": "M416",
           "skin": "Sealed Nether",
           "level": null
+        }
+      ]
+    },
+    {
+      "listing_id": "298975305",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/298975305a%21pyre-druvaen-xsuit--glacier--m416--kill-message--l/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 40,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "xsuit_count": 1,
+      "xsuits": [
+        {
+          "name": "Pyre Druvaen",
+          "level": 3
+        }
+      ],
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 4
+        }
+      ]
+    },
+    {
+      "listing_id": "298923153",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/298923153a%21frost-druvaen-xsuit-lv4--m416-glacier-lv5-hit-effe/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 65,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "xsuit_count": 1,
+      "xsuits": [
+        {
+          "name": "Frost Druvaen",
+          "level": 4
+        }
+      ],
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 5
+        }
+      ]
+    },
+    {
+      "listing_id": "301116378",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/301116378a%21frost-druvaen-xsuit-lv5--m416-glacier-lv5-hit-effe/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 75,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "xsuit_count": 1,
+      "xsuits": [
+        {
+          "name": "Frost Druvaen",
+          "level": 5
+        }
+      ],
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 5
+        }
+      ]
+    },
+    {
+      "listing_id": "298973212",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/298973212a%21m416-glacier-max--lv4-xsuit--2-lv2-xsuits--4-lv3-g/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 130,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "xsuit_count": 3,
+      "xsuits": [
+        {
+          "name": "Verdant Druvaen",
+          "level": 4
+        },
+        {
+          "name": "Frost Druvaen",
+          "level": 2
+        },
+        {
+          "name": "Anukhra",
+          "level": 2
+        }
+      ],
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 7
+        }
+      ]
+    },
+    {
+      "listing_id": "294220843",
+      "source": "PlayerAuctions",
+      "url": "https://www.playerauctions.com/pubg-mobile-account/294220843a%2126-pubg-mobile-global-account--4-xsuit--glacier-m4/",
+      "research_date": "2026-12-20",
+      "source_verified": true,
+      "asking_price": 197,
+      "sold_price": null,
+      "status": "historical_asking_price",
+      "xsuit_count": 4,
+      "xsuits": [],
+      "weapons": [
+        {
+          "type": "M416",
+          "skin": "Glacier",
+          "level": 4
         }
       ]
     }
