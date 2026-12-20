@@ -45,9 +45,10 @@ async function loadSkins(){
    select.add(new Option('Not owned',0));
 
    const max = Number(skin.max)||7;
+   select.dataset.knownMax = skin.max || 0;
 
    for(let i=1;i<=max;i++){
-    select.add(new Option('Level '+i,i));
+    select.add(new Option('Level '+i+(skin.max && i===max?' - MAX':''),i));
    }
 
    card.append(title,select);
