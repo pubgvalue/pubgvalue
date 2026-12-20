@@ -42,3 +42,39 @@ body[data-language="hu"] summary.translated-label::after {
  font-size:18px!important;
  line-height:28px!important;
 }
+
+/* Identical menu dimensions */
+body[data-language] details > summary {
+ min-height:28px!important;
+ line-height:28px!important;
+ font-size:18px!important;
+ margin:0!important;
+}
+
+body[data-language] details {
+ padding:15px!important;
+ margin:15px 0!important;
+}
+
+body[data-language] details > summary::after {
+ line-height:28px!important;
+}
+
+body[data-language] p.translated-label {
+ font-size:16px!important;
+ line-height:22px!important;
+ margin:16px 0!important;
+}
+
+body[data-language="hu"] p.translated-label {
+ position:relative;
+ color:transparent!important;
+}
+
+body[data-language="hu"] p.translated-label::after {
+ position:absolute;
+ inset:0;
+ color:#aaa!important;
+ font-size:16px!important;
+ line-height:22px!important;
+}
