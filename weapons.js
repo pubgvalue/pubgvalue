@@ -9,7 +9,7 @@ async function loadWeapons(){
  button.before(section);
 
  try{
-  const response = await fetch('weapons.json?v=18');
+  const response = await fetch('weapons.json?v=25');
   if(!response.ok) throw new Error('Database unavailable');
 
   const weapons = await response.json();

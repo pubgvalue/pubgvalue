@@ -1,10 +1,160 @@
 {
- "M416":["Glacier","The Fool","Lizard Roar","Wanderer","Call of the Wild","TechnoCore","Cosmic Inquisitor","Flamewraith","Imperial Splendor","Silver Guru","Tidal Embrace","Shinobi Kami","Sealed Nether","Roaring Immolation","Crimson Skyblade"],
- "AKM":["Glacier","Hellfire","Desert Fossil","Wandering Tyrant"],
- "SCAR-L":["Water Blaster","Bloodstained Nemesis"],
- "M762":["Stray Rebellion","8-Bit Unicorn"],
- "AWM":["Field Commander","Godzilla"],
- "Kar98k":["Terror Fang","Kukulkan Fury"],
- "UMP45":["Marine Evolution"],
- "UZI":["Savage Shark"]
+  "M416": [
+    "Glacier",
+    "The Fool",
+    "Lizard Roar",
+    "Wanderer",
+    "Call of the Wild",
+    "TechnoCore",
+    "Cosmic Inquisitor",
+    "Flamewraith",
+    "Imperial Splendor",
+    "Silver Guru",
+    "Tidal Embrace",
+    "Shinobi Kami",
+    "Sealed Nether",
+    "Roaring Immolation",
+    "Crimson Skyblade"
+  ],
+  "AKM": [
+    "Glacier",
+    "Hellfire",
+    "Desert Fossil",
+    "Wandering Tyrant",
+    "Jack-o'-lantern",
+    "Ghillie Dragon",
+    "The Seven Seas",
+    "Codebreaker",
+    "Starsea Admiral",
+    "Sandspring Dominion"
+  ],
+  "SCAR-L": [
+    "Water Blaster",
+    "Bloodstained Nemesis",
+    "Enchanted Pumpkin",
+    "Operation Tomorrow",
+    "Drop the Bass",
+    "Hextech Crystal",
+    "Thorn of Malice",
+    "Luminous Galaxy",
+    "Folly's Clasp",
+    "Serene Lumina",
+    "Fantastical Realm",
+    "Soulbound Prism",
+    "Phoenix Rising"
+  ],
+  "M762": [
+    "Stray Rebellion",
+    "8-Bit Unicorn",
+    "Concerto of Love",
+    "Deadly Precision",
+    "Starcore",
+    "Noctum Sunder",
+    "Luminous Muse",
+    "Skeletal Carver",
+    "Soulspecter Shredder",
+    "Phantasia Siren"
+  ],
+  "AWM": [
+    "Field Commander",
+    "Godzilla",
+    "Valor's Requiem"
+  ],
+  "Kar98k": [
+    "Terror Fang",
+    "Kukulkan Fury",
+    "Moonlit Grace",
+    "Titanium Shark",
+    "Lethal Code",
+    "Violet Volt",
+    "Thornmaker",
+    "Frostbite Fang"
+  ],
+  "UMP45": [
+    "Marine Evolution",
+    "EMP",
+    "Dragonfire",
+    "Outlawed Fantasy",
+    "Cryofrost Shard",
+    "Void Souleater",
+    "Mutant Corps",
+    "Dioscuri"
+  ],
+  "UZI": [
+    "Savage Shark",
+    "Glacier Hammer",
+    "Chained Inferno",
+    "Nebula Sting"
+  ],
+  "M16A4": [
+    "Blood & Bones",
+    "Aurora Pulse",
+    "Skeletal Core",
+    "Saccharine Cage"
+  ],
+  "Groza": [
+    "Ryomen Sukuna",
+    "River Styx",
+    "Nocturnal Judgment",
+    "Burning Godzilla",
+    "Alien Fusion"
+  ],
+  "AUG": [
+    "Forsaken Glace",
+    "Abyssal Howl",
+    "Nyxen Rose",
+    "Nine-Tails Fury"
+  ],
+  "QBZ": [
+    "Nether Phantom",
+    "Fatal Foil",
+    "Empyrean Charm",
+    "Goldchrome Pulser"
+  ],
+  "ACE32": [
+    "Beam Blast",
+    "Icicle Spike",
+    "Mystic Kraken",
+    "Papillon Kiss",
+    "Naturespirit Growth"
+  ],
+  "FAMAS": [
+    "Origin Lumen"
+  ],
+  "Honey Badger": [
+    "Sacred Witherbloom"
+  ],
+  "ASM Abakan": [
+    "Bloodwing Raven"
+  ],
+  "Vector": [
+    "Mecha Drake",
+    "Absolute Zero",
+    "Moonlit Slumber"
+  ],
+  "Thompson": [
+    "Draco Disciple"
+  ],
+  "PP-19 Bizon": [
+    "Spectral Byte"
+  ],
+  "P90": [
+    "Devious Cybercat",
+    "Golden Pegasus"
+  ],
+  "M24": [
+    "Pharaoh's Might",
+    "Circle of Life",
+    "Majestic Cavalry",
+    "Cadence Maestro",
+    "Lucent Verdict",
+    "Voidwave Trigger",
+    "Seven Seas"
+  ],
+  "AMR": [
+    "Scorching Blessing"
+  ],
+  "DP-28": [
+    "Enigmatic Hunter"
+  ]
 }
