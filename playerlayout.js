@@ -1,24 +1,36 @@
-window.addEventListener('load',()=>{
+(function(){
  function movePlayer(){
-  const player = [...document.querySelectorAll('details')]
-  .find(el=>el.querySelector('summary')?.textContent.trim()
-  ==='Player Information');
+  const summary = [...document.querySelectorAll('summary')]
+  .find(el=>el.textContent.trim()==='Player Information');
 
-  if(!player)return;
+  if(!summary)return;
 
-  const first = document.querySelector('details');
+  const player = summary.parentElement;
+  const heading = document.querySelector('h1');
 
-  if(first && first!==player && !player.contains(first)){
-   first.before(player);
+  if(!heading)return;
+
+  const search = [...document.querySelectorAll('input')]
+  .find(el=>el.type==='search' ||
+   /search/i.test(el.placeholder||''));
+
+  const anchor = search &&
+   search.parentElement===heading.parentElement
+   ? search : heading;
+
+  if(anchor.nextElementSibling!==player){
+   anchor.after(player);
   }
  }
 
- movePlayer();
+ window.addEventListener('load',()=>{
+  movePlayer();
 
- const observer = new MutationObserver(movePlayer);
+  const observer = new MutationObserver(movePlayer);
 
- observer.observe(document.body,{
-  childList:true,
-  subtree:true
+  observer.observe(document.body,{
+   childList:true,
+   subtree:true
+  });
  });
-});
+})();
