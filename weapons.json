@@ -1,39 +1,10 @@
 {
  "M416":["Glacier","The Fool","Lizard Roar","Wanderer","Call of the Wild","TechnoCore","Cosmic Inquisitor","Flamewraith","Imperial Splendor","Silver Guru","Tidal Embrace","Shinobi Kami","Sealed Nether","Roaring Immolation","Crimson Skyblade"],
-  "Glacier",
-  "Sealed Nether",
-  "The Fool",
-  "Lizard Roar",
-  "Joker of Spades",
-  "Wanderer",
-  "Imperial Splendor"
- ],
- "AKM": [
-  "Glacier",
-  "Hellfire",
-  "Desert Fossil",
-  "Wandering Tyrant"
- ],
- "SCAR-L": [
-  "Water Blaster",
-  "Bloodstained Nemesis"
- ],
- "M762": [
-  "Stray Rebellion",
-  "8-Bit Unicorn"
- ],
- "AWM": [
-  "Field Commander",
-  "Godzilla"
- ],
- "Kar98k": [
-  "Terror Fang",
-  "Kukulkan Fury"
- ],
- "UMP45": [
-  "Marine Evolution"
- ],
- "UZI": [
-  "Savage Shark"
- ]
+ "AKM":["Glacier","Hellfire","Desert Fossil","Wandering Tyrant"],
+ "SCAR-L":["Water Blaster","Bloodstained Nemesis"],
+ "M762":["Stray Rebellion","8-Bit Unicorn"],
+ "AWM":["Field Commander","Godzilla"],
+ "Kar98k":["Terror Fang","Kukulkan Fury"],
+ "UMP45":["Marine Evolution"],
+ "UZI":["Savage Shark"]
 }
